@@ -1,74 +1,66 @@
-# 💫 About Me
+# Aarushi Gupta
 
-Software Engineering graduate (May 2025) with hands-on experience building **full-stack web applications, iOS apps, and data-driven systems**.  
-I enjoy owning features end-to-end — from APIs and data models to deployment, debugging, and iteration based on real usage.  
-Seeking **software engineering roles** where I can work on production systems, solve real-world problems, and collaborate closely with users and teams.
+### Software Engineering · Applied AI · Business Applications
 
-- 🏆 Smart India Hackathon 2023 — Top 10 Finalist out of 50,000+ teams (Ministry of Education, Govt. of India)
-- 🌍 Selected for McKinsey Forward Program (Global Cohort, Dec 2025)
-- 📄 Published Researcher — ICCI 2025
-- 📍 Bareilly, UP → open to Bangalore
+I build applications that help people work with documents, operational data and business decisions. My recent work combines **Python, FastAPI, React, TypeScript and SQL** with retrieval systems, workflow automation and constraint optimization.
 
----
+I’m a **Youth Fellow at MCCIA in Pune**, working on practical AI and software use cases for MSMEs. I’m interested in **Software Engineer and Applied AI Engineer** opportunities.
 
-## 🌐 Socials
+Pune, India · [LinkedIn](https://www.linkedin.com/in/aarushi-gupta-dev/) · [Email](mailto:guptaaarushi592@gmail.com)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aarushi-gupta-735786222/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white)](mailto:aarugupta0509@gmail.com)
+## Selected projects
 
----
+### [ChangeGuard — change review and impact analysis](https://github.com/aarushi787/changeguard-ai)
 
-## 💻 Tech Stack
+Compare revisions, trace affected dependencies and review changes across engineering, supplier and quality workflows. The application includes source-linked evidence, independent approvals and audit history.
 
-**Languages**  
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![SQL](https://img.shields.io/badge/sql-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+**Engineering focus:** versioned data, access controls, deterministic comparison and review workflows.  
+**Stack:** React, TypeScript, FastAPI, SQLAlchemy, PostgreSQL.  
+**Status:** working pilot MVP with documented extraction and deployment limits.
 
-**iOS Development**  
-![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-0D62E4?style=for-the-badge&logo=swift&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
+[Demo guide](https://github.com/aarushi787/changeguard-ai/blob/main/DEMO_GUIDE.md) · [Architecture](https://github.com/aarushi787/changeguard-ai/blob/main/ARCHITECTURE.md) · [Tests](https://github.com/aarushi787/changeguard-ai/tree/main/tests) · [Limitations](https://github.com/aarushi787/changeguard-ai/blob/main/KNOWN_LIMITATIONS.md)
 
-**Web & Backend**  
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
+### [Local RAG — document retrieval with source-linked answers](https://github.com/aarushi787/local-rag)
 
-**AI & ML**  
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
+A document question-answering application with local Ollama inference, hybrid vector/keyword retrieval, citations, streaming responses and a React interface. PostgreSQL/pgvector stores the document index; the documented setup includes a hosted database option.
 
-**Tools & DevOps**  
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+**Engineering focus:** document processing, retrieval evaluation, permission-aware access and grounded responses.  
+**Stack:** Python, FastAPI, Ollama, PostgreSQL/pgvector, React.  
+**Status:** evaluation-stage application; measured results and outstanding release checks are recorded in the repository.
 
----
+[Retrieval design](https://github.com/aarushi787/local-rag/blob/main/docs/RETRIEVAL_PIPELINE.md) · [Evaluation framework](https://github.com/aarushi787/local-rag/blob/main/docs/EVALUATION_FRAMEWORK.md) · [Results and limits](https://github.com/aarushi787/local-rag/blob/main/reports/comparison.md)
 
-## 🚀 Featured Projects
+### [PromiseFlow — production planning and delivery-promise checks](https://github.com/aarushi787/promiseflow-ai)
 
-| Project | Stack | Highlight |
-|---|---|---|
-| **Resume Parser & Job Matcher** | Node.js, JS, n-gram NLP | Built without LLMs — fully auditable matching pipeline |
-| **Mathematical Reasoning Engine** | Python, DeepSeek, FastAPI | 25% accuracy improvement over baseline |
-| **Fraud Detection System** | Python, scikit-learn | 95% precision on transaction datasets |
-| **SAP O2C Graph Explorer** | JavaScript, D3.js, NL→SQL | Anomaly detection in order-to-cash flow |
-| **Air Pollution Forecasting** | Python, LSTM, ARIMA | 20% forecasting error reduction |
-| **Swaath — Hospital Management** | Swift, SwiftUI, Firebase | 100+ daily users, 99%+ uptime |
+Check delivery commitments against resource and material constraints, compare recovery scenarios and review proposed schedules before activation. Scheduling uses **Google OR-Tools CP-SAT**, with independent validation of proposed plans.
 
----
+**Engineering focus:** constraint modelling, scenario analysis, persistent records and approval controls.  
+**Stack:** Python, FastAPI, OR-Tools, React, TypeScript, SQLite/PostgreSQL.  
+**Status:** pilot MVP using synthetic demonstration data, with explicit planning limits.
+
+[Demo guide](https://github.com/aarushi787/promiseflow-ai/blob/main/docs/DEMO_GUIDE.md) · [Architecture](https://github.com/aarushi787/promiseflow-ai/blob/main/docs/ARCHITECTURE.md) · [Tests](https://github.com/aarushi787/promiseflow-ai/tree/main/tests) · [Limitations](https://github.com/aarushi787/promiseflow-ai/blob/main/docs/KNOWN_LIMITATIONS.md)
+
+## More work
+
+| Project | What it explores | Stack |
+| --- | --- | --- |
+| [SAP O2C Graph Explorer](https://github.com/aarushi787/SAP-O2C-Graph-Explorer) | Order-to-cash relationships, anomaly exploration and natural-language SQL queries in a take-home prototype | React, JavaScript, SQLite WASM |
+| [Fox Orthotics](https://github.com/aarushi787/Orthotics-E-Commerce-Main) | Product discovery, storefront and administration workflows | React, TypeScript, Express, Firebase |
+| [Resume Analyzer](https://github.com/aarushi787/resume-analyzer) | Document parsing and explainable matching against configurable job criteria | FastAPI, React, scikit-learn, SQLite |
+
+## Technical toolkit
+
+- **Languages:** Python, TypeScript, JavaScript, SQL, Swift
+- **Applications:** FastAPI, React, Node.js/Express, REST APIs, SwiftUI
+- **Data and AI:** PostgreSQL/pgvector, SQLite, Firebase, Ollama, retrieval-augmented generation, pandas, scikit-learn
+- **Engineering:** Git, automated tests, database migrations, API integration and technical documentation
+
+## Background
+
+B.Tech in Computer Science, SRM Institute of Science and Technology, 2025 — **CGPA 8.91/10**.
+
+Earlier experience includes an **iOS application-development internship at Infosys**, contributing to a Swift/SwiftUI hospital-management application, and student leadership with SRM’s placement team.
+
+I enjoy turning a business problem into working software, understanding where it fails and improving it through testing and feedback.
+
+[Get in touch](mailto:guptaaarushi592@gmail.com) · [View my LinkedIn profile](https://www.linkedin.com/in/aarushi-gupta-dev/)
